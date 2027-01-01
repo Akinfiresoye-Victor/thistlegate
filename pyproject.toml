@@ -11,3 +11,10 @@ requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Akinfiresoye-Victor/thistlegate"
+Repository = "https://github.com/Akinfiresoye-Victor/thistlegate"
+Issues = "https://github.com/Akinfiresoye-Victor/thistlegate/issues"
+Documentation = "https://github.com/Akinfiresoye-Victor/thistlegate#readme"
+Changelog = "https://github.com/Akinfiresoye-Victor/thistlegate/releases"

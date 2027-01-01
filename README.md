@@ -43,6 +43,7 @@ with the original arguments and result.
 - [Limitations and security](#limitations-and-security)
 - [Troubleshooting](#troubleshooting)
 - [Development](#development)
+- [Contributing and community](#contributing-and-community)
 - [License](#license)
 
 ## Install
@@ -865,6 +866,16 @@ The test suite uses Python's standard `unittest` module and does not require
 third-party test packages.
 
 Build/install metadata is in `pyproject.toml`. Runtime code is in `src/`.
+
+## Contributing and community
+
+Contributions are welcome. Before opening a pull request, read
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+- Report bugs or request features through [GitHub Issues](https://github.com/Akinfiresoye-Victor/thistlegate/issues).
+- Review the [Code of Conduct](CODE_OF_CONDUCT.md) before participating.
+- Read [SECURITY.md](SECURITY.md) before reporting a vulnerability.
+- Review [published releases](https://github.com/Akinfiresoye-Victor/thistlegate/releases) for changes.
 
 ## License
 
