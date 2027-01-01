@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+thistlegate-data/
+.notary_key
+*.db
